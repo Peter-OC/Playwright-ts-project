@@ -1,0 +1,40 @@
+1- Instalación de NVM, Node, NPM y Playwright
+
+NVM es un gestor de versiones de Node
+Instalar primero NVM (usando git bash) con el siguiente enlace:
+https://github.com/nvm-sh/nvm
+https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
+
+Instalamos Node segun la guia con: nvm install node
+
+Instalamos Playwright:
+https://playwright.dev/docs/intro
+
+Playwright se instala en el proyecto en cuesttion no de forma global
+asi cada proyecto tiene su version y no crea conflicto
+y permite CI/CD mas predecible
+
+1. Crea una carpeta para tu proyecto en la ubicacion deseada:
+mkdir mi-proyecto-playwright
+cd mi-proyecto-playwrightShow more
+
+2. Inicializa el proyecto Node.js
+Esto crea el package.json, donde quedarán registradas todas las dependencias.
+npm init -y
+
+3. Instala Playwright como dependencia de desarrollo
+Esta es la forma más ordenada, recomendada por Microsoft/Playwright:
+npm install -D @playwright/test
+
+4. Instala los navegadores
+npx playwright installShow more lines
+
+5. (Opcional pero recomendado) Inicializar estructura base
+Playwright puede crear por ti la estructura del proyecto:
+npx playwright test --init
+
+
+Intala la extensiones de Playwright de visual studio o del ide que uses:
+
+Playwright Test for VSCode (Microsoft)
+Playwright Test Snippets (de Mark Skelton)
